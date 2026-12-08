@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background-image: url(/images/tree\ sunset.jpg);
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+
+}
+.child1{
+    height: 80%;
+    width: 40%;
+    background-image: url(/images/macdonalds\ bucket.jpg);
+background-size: cover;
+align-items: center;
+justify-content: center;
+display: flex;
+flex-direction: column;
+
+
+}
+.child2{
+    height: 80%;
+    width:40% ;
+    background-image: url(/images/yellow.jpg);
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+}
+.child2 input{
+    width: 50%;
+    height: 8%;
+}
+.child2 input{
+    margin: 10px;
+}
+.child2 button{
+    color: black;
+    background-color: aqua;
+    border: none;
+    height: 8%;
+    width: 20%;
+}
+
+.child2 h2{
+    margin-top: -10px;
+}
+.child1 p{
+    width: 50%;
+}
