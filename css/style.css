@@ -57,4 +57,8 @@ flex-direction: column;
 }
 .child1 p{
     width: 50%;
+    color: white;
+}
+.child1 h1{
+    color: white;
 }
